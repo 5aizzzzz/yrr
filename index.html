@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Hanu ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Background canvas for stars -->
+  <canvas id="starCanvas"></canvas>
+
+  <!-- Butterflies container -->
+  <div id="butterflies" aria-hidden="true"></div>
+
+  <!-- Pages wrapper -->
+  <div id="app">
+
+    <!-- PAGE 1 -->
+    <section class="page active" id="page-1">
+      <div class="glass-card">
+        <p class="eyebrow">a message</p>
+        <h1 class="page-title">For Hanu <span class="heart-glow">❤️</span></h1>
+        <p class="page-body">
+          Please read this till the end.<br /><br />
+          That's all I'm asking.
+        </p>
+        <button class="btn" data-next="2">Continue</button>
+      </div>
+    </section>
+
+    <!-- PAGE 2 -->
+    <section class="page" id="page-2">
+      <div class="glass-card">
+        <p class="page-body large">
+          I've been thinking about our conversation.<br /><br />
+          Not for a few minutes.<br /><br />
+          Not for a few hours.<br /><br />
+          For a long time.
+        </p>
+        <button class="btn" data-next="3">Continue</button>
+      </div>
+    </section>
+
+    <!-- PAGE 3 -->
+    <section class="page" id="page-3">
+      <div class="glass-card">
+        <h2 class="page-title">I'm Sorry</h2>
+        <p class="page-body typewriter" id="typewriter-3"></p>
+        <button class="btn hidden" id="btn-3" data-next="4">Continue</button>
+      </div>
+    </section>
+
+    <!-- PAGE 4 -->
+    <section class="page" id="page-4">
+      <div class="glass-card">
+        <h2 class="page-title">.......</h2>
+        <p class="page-body">
+          The truth is…<br /><br />
+          I don't want to lose you.<br /><br />
+          You mean more to me than my ego,<br />
+          more than this argument,<br />
+          and more than being right.
+        </p>
+        <button class="btn" data-next="5">Continue</button>
+      </div>
+    </section>
+
+    <!-- PAGE 5 -->
+    <section class="page" id="page-5">
+      <div class="glass-card letter-card">
+        <h2 class="page-title">A Letter For You <span class="heart-glow">❤️</span></h2>
+        <div class="letter-body" id="letter-body">
+          <p class="typewriter" id="typewriter-5"></p>
+        </div>
+        <button class="btn hidden" id="btn-5" data-next="6">Continue ❤️</button>
+      </div>
+    </section>
+
+    <!-- PAGE 6 -->
+    <section class="page final-page" id="page-6">
+      <div class="glass-card">
+        <p class="page-body large">
+          I can't change the past.<br /><br />
+          I can't take back mistakes.<br /><br />
+          But I can choose what I do from here.<br /><br />
+          And I choose you.
+        </p>
+        <p class="thanks-text">Thank you for reading.</p>
+        <button class="btn final-btn" id="final-btn">I'm here whenever you're ready ❤️</button>
+      </div>
+    </section>
+
+    <!-- HEART FINALE OVERLAY -->
+    <div id="finale-overlay" class="hidden" aria-live="polite">
+      <div id="finale-content">
+        <div id="heart-burst" aria-hidden="true"></div>
+        <p class="finale-text">
+          No pressure.<br />
+          No expectations.<br /><br />
+          Just honesty.<br /><br />
+          And love. <span class="heart-glow">❤️</span>
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
